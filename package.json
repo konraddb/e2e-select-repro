@@ -1,0 +1,20 @@
+{
+  "name": "e2e-select-cut-repro",
+  "private": true,
+  "type": "module",
+  "description": "Reproduction: e2e lists 60 options of a long <select> to the agent without saying more exist.",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "observe": "node observe.ts",
+    "missing": "node missing-option.ts",
+    "agent": "node agent.ts"
+  },
+  "dependencies": {
+    "@e2e-dev/core": "0.26.1",
+    "@e2e-dev/web": "0.17.2"
+  },
+  "optionalDependencies": {
+    "ai": "7.1.1",
+    "@ai-sdk/anthropic": "4.0.115"
+  }
+}
